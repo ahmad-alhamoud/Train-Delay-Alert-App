@@ -18,3 +18,10 @@ telegram:
   bot:
     username: DbCommuterBot
     token: 8831777872:AAFp6YRYK3lwTkgWNnUpq13GhmYUnXESxFs
+
+db:
+  api:
+    base-url: https://apis.deutschebahn.com/db-api-marketplace/apis/timetables/v1
+    client.id: ${DB_CLIENT_ID}
+    api-key: ${DB_API_KEY}
+    default-eva-no: ${DB_DEFAULT_EVA_NO:8010159}
